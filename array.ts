@@ -1,10 +1,13 @@
-const skills : [number, string] = [1, 'Dev'];
+const skills : readonly [number, string] = [1, 'Dev'];
 
-const id = skills[0];
-const skillname = skills[1];
-console.log(id, skillname)
+const skill: ReadonlyArray<string> = ['a', 'asad']
 
-const skill : [number, string, ...boolean[]] = [1, 'Dev', true,true];
+
+// const id = skills[0];
+// const skillname = skills[1];
+// console.log(id, skillname)
+//
+// const skill : [number, string, ...boolean[]] = [1, 'Dev', true,true];
 // for (const skill of skills) {
 //   console.log(skill.toLowerCase());
 // }
