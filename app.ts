@@ -1,7 +1,23 @@
-let revenue: number = 1000;
-let bonus: number = 500;
-let c: string = 'sdf';
-let d: boolean = true;
+function getFullName(user: {firn: string, surn: string}) : string  {
 
-let res: number = revenue + bonus;
-console.log(res);
+  return `${user.firn}, ${user.surn}`
+}
+
+
+const getFullNameArrow = (first: string, surnmae: string) : string => {
+  return '';
+}
+
+
+const user = {
+  firn: 'ant',
+  surn: 'Lar',
+  city: 'Mosc',
+  age: 30,
+  skills: {
+    dev: true,
+    devops: true
+  }
+};
+
+console.log(getFullName(user))
